@@ -1,0 +1,54 @@
+/* ==========================================================
+   animations.css - subtle motion. Everything is disabled for
+   people who prefer reduced motion (see the media query at the end).
+   ========================================================== */
+
+/* smooth theme switch (class is added briefly by script.js while toggling) */
+html.theme-transition,
+html.theme-transition *,
+html.theme-transition *::before,
+html.theme-transition *::after {
+  transition: background-color .4s ease, color .4s ease, border-color .4s ease, box-shadow .4s ease !important;
+}
+
+/* scroll reveal: elements start hidden only when JS is running (html.js) */
+html.js .reveal { opacity: 0; transform: translateY(26px); transition: opacity .8s var(--ease), transform .8s var(--ease); transition-delay: var(--delay, 0s); }
+html.js .reveal.is-visible { opacity: 1; transform: none; }
+
+/* hero entrance */
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+@keyframes pop-in { from { opacity: 0; transform: translateY(30px) scale(.96); } to { opacity: 1; transform: none; } }
+.hero-copy > * { animation: rise .8s var(--ease) both; }
+.hero-copy > *:nth-child(1) { animation-delay: .05s; }
+.hero-copy > *:nth-child(2) { animation-delay: .15s; }
+.hero-copy > *:nth-child(3) { animation-delay: .25s; }
+.hero-copy > *:nth-child(4) { animation-delay: .35s; }
+.hero-visual > img { animation: pop-in 1s var(--ease) .2s both; }
+.float-chip { animation: rise .8s var(--ease) .7s both, float 6s ease-in-out 1.5s infinite; }
+.float-chip.two { animation-delay: .9s, 2.5s; }
+
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+
+/* floating WhatsApp button: soft ring pulse */
+.wa-float::after { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--wa); animation: ring 2.8s ease-out infinite; pointer-events: none; }
+@keyframes ring { 0% { transform: scale(1); opacity: .7; } 80%, 100% { transform: scale(1.55); opacity: 0; } }
+
+/* search overlay + panel */
+.search-overlay.is-open { animation: fade .2s ease both; }
+.search-overlay.is-open .search-panel { animation: pop-in .3s var(--ease) both; }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+
+/* hamburger icon swap */
+.nav-toggle .icon-close { display: none; }
+.nav-toggle[aria-expanded="true"] .icon-close { display: block; }
+.nav-toggle[aria-expanded="true"] .icon-open { display: none; }
+
+/* announcement dot */
+.announcement-dot { animation: blink 2.4s ease-in-out infinite; }
+@keyframes blink { 50% { opacity: .35; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
+  html.js .reveal { opacity: 1; transform: none; }
+}

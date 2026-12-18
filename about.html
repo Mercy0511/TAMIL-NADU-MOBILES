@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us | TAMIL NADU MOBILES, Sankarapuram</title>
+  <meta name="description" content="About TAMIL NADU MOBILES, a local mobile retail store on Kallai Main Road, Sankarapuram, Kallakurichi District, Tamil Nadu.">
+  <meta name="theme-color" content="#0a1230">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TAMIL NADU MOBILES">
+  <meta property="og:title" content="About Us | TAMIL NADU MOBILES">
+  <meta property="og:description" content="A local mobile retail store in Sankarapuram, Kallakurichi District.">
+  <meta property="og:image" content="images/banners/og-image.png">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var t = "light";
+      try { t = localStorage.getItem("tnm-theme") || "light"; } catch (e) {}
+      document.documentElement.setAttribute("data-theme", t === "dark" ? "dark" : "light");
+      document.documentElement.classList.add("js");
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body data-page="about">
+  <div id="site-header-mount"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">About Us</span></nav>
+        <h1 style="font-size:clamp(2rem,4.5vw,3rem)">About TAMIL NADU MOBILES</h1>
+        <p>A local mobile retail store serving Sankarapuram and the surrounding Kallakurichi District.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:32px">
+      <div class="container split">
+        <div class="reveal">
+          <span class="eyebrow">Our store</span>
+          <h2>Your local mobile shopping destination</h2>
+          <p style="color:var(--text-muted)">TAMIL NADU MOBILES is a mobile retail store in Sankarapuram. You can visit us to see phones and accessories in person, or message us on WhatsApp to ask about a model, its price and whether it is available.</p>
+          <p style="color:var(--text-muted)">This website is a convenient way to browse what we offer and start a conversation with us.</p>
+        </div>
+        <div class="card info-card reveal">
+          <div class="info-list">
+            <div class="info-item"><span class="ico" data-icon="map-pin" data-size="22"></span><div><h3>Store location</h3><address id="about-address"></address></div></div>
+            <div class="info-item"><span class="ico" data-icon="message-circle" data-size="22"></span><div><h3>Ask us anything</h3><p>Send a WhatsApp message about any product.</p></div></div>
+          </div>
+          <a class="btn btn-outline btn-sm" id="about-map" href="#" target="_blank" rel="noopener"><span data-icon="map-pin" data-size="16"></span> Open in Google Maps</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="cats-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">What we offer</span>
+          <h2 id="cats-title">Product categories</h2>
+          <p>Browse these categories on the website, and ask us what is currently in the store.</p>
+        </div>
+        <ul class="chip-row reveal" id="about-categories"></ul>
+        <p style="margin-top:28px"><a class="btn btn-primary" href="products.html">Browse products <span class="icon-arrow" data-icon="arrow-right" data-size="18"></span></a></p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Customer-focused shopping</span>
+          <h2 id="how-title">How enquiries work</h2>
+          <p>We keep it simple and personal. This website does not take online orders or payments.</p>
+        </div>
+        <div class="grid steps">
+          <article class="card step reveal"><h3>Browse</h3><p>Look through smartphones, accessories, smartwatches and audio on the Products page.</p></article>
+          <article class="card step reveal"><h3>Enquire on WhatsApp</h3><p>Tap the enquiry button on any product. A message with the product name is ready for you to send.</p></article>
+          <article class="card step reveal"><h3>Confirm with the shop</h3><p>We reply with the price and availability, and you can visit the store to see the product.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2>Have a question? Get in touch.</h2>
+          <p>Message us on WhatsApp or visit the contact page for our address and details.</p>
+          <div class="promo-cta">
+            <a class="btn btn-light" href="contact.html">Contact us <span class="icon-arrow" data-icon="arrow-right" data-size="18"></span></a>
+            <a class="btn btn-ghost-light" data-wa><span data-icon="message-circle" data-size="18"></span> Chat on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

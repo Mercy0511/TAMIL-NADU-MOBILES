@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace the URL below with your real site address after deploying.
+Sitemap: https://YOUR-USERNAME.github.io/TAMIL-NADU-MOBILES/sitemap.xml

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products | TAMIL NADU MOBILES, Sankarapuram</title>
+  <meta name="description" content="Browse smartphones, accessories, smartwatches and earbuds at TAMIL NADU MOBILES. Search by name or brand, filter by price and enquire on WhatsApp.">
+  <meta name="theme-color" content="#0a1230">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TAMIL NADU MOBILES">
+  <meta property="og:title" content="Products | TAMIL NADU MOBILES">
+  <meta property="og:description" content="Browse smartphones, accessories and more. Enquire on WhatsApp for price and availability.">
+  <meta property="og:image" content="images/banners/og-image.png">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var t = "light";
+      try { t = localStorage.getItem("tnm-theme") || "light"; } catch (e) {}
+      document.documentElement.setAttribute("data-theme", t === "dark" ? "dark" : "light");
+      document.documentElement.classList.add("js");
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body data-page="products">
+  <div id="site-header-mount"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Products</span></nav>
+        <h1 style="font-size:clamp(2rem,4.5vw,3rem)">Our Products</h1>
+        <p>Search by name, brand or category, then enquire on WhatsApp for the latest price and availability.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:24px">
+      <div class="container">
+        <div class="notice" style="margin-bottom:22px">
+          <span data-icon="info" data-size="18"></span>
+          <p><strong>Demo catalogue.</strong> Products, prices and offers shown here are samples until the shop confirms its real stock and prices.</p>
+        </div>
+
+        <form class="card toolbar" id="filter-form" role="search" aria-label="Filter products">
+          <div class="toolbar-row">
+            <div class="field field-search">
+              <label for="filter-q">Search</label>
+              <div class="input-icon"><span data-icon="search" data-size="18"></span><input class="input" id="filter-q" type="search" placeholder="Search by name, brand or category" autocomplete="off"></div>
+            </div>
+            <div class="field"><label for="filter-brand">Brand</label><select class="select" id="filter-brand"></select></div>
+            <div class="field"><label for="filter-price">Price range</label><select class="select" id="filter-price"></select></div>
+            <div class="field"><label for="filter-sort">Sort by</label>
+              <select class="select" id="filter-sort">
+                <option value="">Featured</option>
+                <option value="asc">Price: Low to High</option>
+                <option value="desc">Price: High to Low</option>
+              </select>
+            </div>
+          </div>
+          <div class="chip-row" id="category-chips" role="group" aria-label="Categories"></div>
+          <div class="toolbar-foot">
+            <div class="chip-row">
+              <button type="button" class="chip" id="filter-new" aria-pressed="false"><span data-icon="sparkles" data-size="16"></span> New arrivals</button>
+              <button type="button" class="btn btn-outline btn-sm" id="clear-filters" disabled><span data-icon="rotate-ccw" data-size="16"></span> Clear filters</button>
+            </div>
+            <p class="result-count" id="result-count" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+
+        <div class="grid product-grid" id="product-grid"></div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <div class="ico" data-icon="search" data-size="30"></div>
+          <h2 style="font-size:1.5rem">No products found</h2>
+          <p id="empty-text">Nothing matches the current filters.</p>
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" id="empty-clear"><span data-icon="rotate-ccw" data-size="18"></span> Clear filters</button>
+            <a class="btn btn-wa" id="empty-wa" href="#" target="_blank" rel="noopener"><span data-icon="message-circle" data-size="18"></span> Ask on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

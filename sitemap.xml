@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace YOUR-USERNAME (or your custom domain) after deploying. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-USERNAME.github.io/TAMIL-NADU-MOBILES/</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/TAMIL-NADU-MOBILES/products.html</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/TAMIL-NADU-MOBILES/about.html</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/TAMIL-NADU-MOBILES/contact.html</loc></url>
+</urlset>

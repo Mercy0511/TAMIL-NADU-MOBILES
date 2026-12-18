@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | TAMIL NADU MOBILES, Sankarapuram</title>
+  <meta name="description" content="Contact TAMIL NADU MOBILES on Kallai Main Road, Sankarapuram, Kallakurichi District. Message us on WhatsApp to ask about phones and accessories.">
+  <meta name="theme-color" content="#0a1230">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TAMIL NADU MOBILES">
+  <meta property="og:title" content="Contact | TAMIL NADU MOBILES">
+  <meta property="og:description" content="Visit us in Sankarapuram or message us on WhatsApp.">
+  <meta property="og:image" content="images/banners/og-image.png">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var t = "light";
+      try { t = localStorage.getItem("tnm-theme") || "light"; } catch (e) {}
+      document.documentElement.setAttribute("data-theme", t === "dark" ? "dark" : "light");
+      document.documentElement.classList.add("js");
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body data-page="contact">
+  <div id="site-header-mount"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Contact</span></nav>
+        <h1 style="font-size:clamp(2rem,4.5vw,3rem)">Contact Us</h1>
+        <p>Visit the store, or send us a message on WhatsApp.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:32px">
+      <div class="container contact-grid">
+        <div style="display:grid;gap:24px">
+          <div class="card info-card reveal">
+            <div class="info-list">
+              <div class="info-item"><span class="ico" data-icon="store" data-size="22"></span><div><h3>Shop</h3><p>TAMIL NADU MOBILES</p></div></div>
+              <div class="info-item"><span class="ico" data-icon="map-pin" data-size="22"></span><div><h3>Address</h3><address id="c-address"></address><p class="form-note" style="margin-top:4px">Exact address to be verified with the shop.</p></div></div>
+              <div class="info-item"><span class="ico" data-icon="phone" data-size="22"></span><div><h3>Phone</h3><p id="c-phone"></p></div></div>
+              <div class="info-item"><span class="ico" data-icon="clock" data-size="22"></span><div><h3>Business hours</h3>
+                <table class="hours-table"><tbody id="c-hours"></tbody></table>
+                <p class="form-note" id="c-hours-note">Placeholder hours - to be confirmed by the shop.</p></div></div>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:12px">
+              <a class="btn btn-wa" data-wa><span data-icon="message-circle" data-size="18"></span> Chat on WhatsApp</a>
+              <a class="btn btn-outline" id="c-map-link" href="#" target="_blank" rel="noopener"><span data-icon="map-pin" data-size="18"></span> Open in Google Maps</a>
+            </div>
+            <div class="notice" id="wa-setup-note" style="margin-top:20px">
+              <span data-icon="info" data-size="18"></span>
+              <p>The shop's verified WhatsApp number has not been added yet (js/config.js). Until then, WhatsApp buttons open a ready-made message that you choose a contact for.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card form-card reveal">
+          <h2 style="font-size:1.6rem">Send us a message</h2>
+          <p class="form-note" style="margin-bottom:22px">Fill in your details and we will open WhatsApp with your message ready to send. Your message is not stored on this website.</p>
+          <form id="contact-form" novalidate>
+            <div class="field">
+              <label for="c-name">Your name</label>
+              <input class="input" id="c-name" name="name" type="text" autocomplete="name" aria-describedby="err-name" aria-invalid="false" required>
+              <p class="field-error" id="err-name" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="c-phone-input">Phone number</label>
+              <input class="input" id="c-phone-input" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile number" aria-describedby="err-phone" aria-invalid="false" required>
+              <p class="field-error" id="err-phone" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="c-message">Message</label>
+              <textarea class="textarea" id="c-message" name="message" placeholder="Which phone or accessory are you looking for?" aria-describedby="err-message" aria-invalid="false" required></textarea>
+              <p class="field-error" id="err-message" role="alert"></p>
+            </div>
+            <button class="btn btn-wa btn-block" type="submit"><span data-icon="message-circle" data-size="18"></span> Send via WhatsApp</button>
+            <p class="form-note" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="map-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Find us</span>
+          <h2 id="map-title">Location</h2>
+        </div>
+        <div class="map-box reveal" id="map-box">
+          <div>
+            <span data-icon="map-pin" data-size="32"></span>
+            <p style="margin:10px 0 14px"><strong>Map placeholder</strong><br>The live Google Map will appear here once the shop's map embed link is added in js/config.js.</p>
+            <a class="btn btn-outline btn-sm" id="c-map-link-2" href="#" target="_blank" rel="noopener">Search this area on Google Maps</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

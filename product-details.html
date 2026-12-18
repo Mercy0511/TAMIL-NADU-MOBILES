@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product Details | TAMIL NADU MOBILES</title>
+  <meta name="description" content="Product details at TAMIL NADU MOBILES, Sankarapuram. Enquire on WhatsApp for price and availability.">
+  <meta name="theme-color" content="#0a1230">
+  <meta property="og:type" content="product">
+  <meta property="og:site_name" content="TAMIL NADU MOBILES">
+  <meta property="og:title" content="Product Details | TAMIL NADU MOBILES">
+  <meta property="og:description" content="Enquire on WhatsApp for price and availability.">
+  <meta property="og:image" content="images/banners/og-image.png">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var t = "light";
+      try { t = localStorage.getItem("tnm-theme") || "light"; } catch (e) {}
+      document.documentElement.setAttribute("data-theme", t === "dark" ? "dark" : "light");
+      document.documentElement.classList.add("js");
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body data-page="details">
+  <div id="site-header-mount"></div>
+
+  <main id="main">
+    <section class="section" style="padding-block:clamp(28px,4vw,48px) clamp(40px,6vw,72px)">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="products.html">Products</a><span aria-hidden="true">/</span><span id="crumb-current" aria-current="page">Product</span></nav>
+        <div id="detail-root"><p>Loading product...</p></div>
+        <noscript><p>Please enable JavaScript to view product details, or <a href="products.html">browse all products</a>.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="related-section" aria-labelledby="rel-title" hidden>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">You may also like</span>
+          <h2 id="rel-title">Related products</h2>
+        </div>
+        <div class="grid product-grid" id="related-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
